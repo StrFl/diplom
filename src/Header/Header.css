@@ -1,0 +1,46 @@
+.logo {
+    height: 79px;
+    width: 297px;
+}
+
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 79px;
+    width: 600px;
+    gap: 32px;
+    margin-left: 400px;
+
+}
+
+.nav-item {
+    text-decoration: none;
+    color: black;
+    font-family: InterMedium;
+}
+
+.nav-item-lk {
+    color: white;
+    background-color: black;
+    width: 180px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+

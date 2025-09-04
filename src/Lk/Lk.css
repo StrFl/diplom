@@ -1,0 +1,80 @@
+.lk-main {
+    width: 1280px;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+
+}
+
+.lk-title {
+    font-family: InterBold;
+    font-size: 2rem;
+    width: 1280px;
+    display: flex;
+    justify-content: center;
+
+    margin-top: 50px;
+}
+
+
+
+.lk-input-label {
+    width: 700px;
+    height: 85px;
+    border: 1px #E6E6E6 solid;
+    border-radius: 15px;
+}
+
+.lk-input {
+    width: 650px;
+    height: 40px;
+    margin-left: 10px;
+    border: none;
+    font-family: InterRegular;
+    outline: none;
+}
+
+
+
+
+
+.lk-input-label-text {
+    height: 20px;
+    font-family: InterMedium;
+    color: #959595;
+    font-size: 0.8rem;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+
+.lupa {
+    width: 23px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.lk-otvet {
+    width: 700px;
+    height: 400px;
+    border: 1px #E6E6E6 solid;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.lk-otvet-container {
+    width: 1280px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.lk-otvet-text {
+    font-family: intermedium;
+    font-size: 1rem;
+
+}
+
+.lk-otvet {
+    padding: 15px;
+}

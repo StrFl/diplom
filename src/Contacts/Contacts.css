@@ -1,0 +1,70 @@
+.cont-title{
+    font-family: InterBold;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 80px;
+
+}
+
+.contact-img {
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+
+.cont-img {
+    width: 50px;
+}
+
+.cont-card-title {
+    font-family: InterRegular;
+    font-size: 1rem;
+    margin-top: 15px;
+}
+
+.cont-card {
+    width: 300px;
+    height: 400px;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cont-line {
+    width: 30px;
+    height: 15px;
+    border-top: 2px rgb(69, 69, 69) solid;
+
+    margin-top: 15px;
+}
+
+.cont-text-title {
+    font-family: InterBold;
+    word-wrap: wrap;
+
+    width: 300px;
+    height: 75px;
+
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+    
+}
+
+.cont-gap {
+    gap: 80px;
+    width: 1280px;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.cont-text {
+    text-align: center;
+    font-family: InterRegular;
+
+}

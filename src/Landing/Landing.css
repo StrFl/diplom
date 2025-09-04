@@ -1,0 +1,121 @@
+.land-title {
+  font-size: 2.5rem;
+  font-family: InterBold;
+  margin-top: 150px;
+  width: 837px;
+  height: 162px;
+  
+}
+
+.news-title {
+  font-size: 1.5rem;
+  font-family: InterRegular;
+  margin-bottom: 30px;
+
+
+}
+
+.news-card {
+  background-color: #f1f1f1;
+  width: 613.5px;
+  height: 200px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  padding: 10px;
+
+
+
+}
+
+.news-img {
+  min-width: 220px;
+  min-height: 100px;
+  border-radius: 10px;
+  
+
+  
+}
+
+
+.news-1 {
+  width: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 180px;
+
+
+}
+
+.news-2 {
+  width: 430px;
+  height: 180px;
+  margin-left: 30px;
+  color: black;
+  font-family: InterRegular;
+}
+
+.news-2-title {
+  font-family: InterMedium;
+  font-size: 1.3rem;
+  height: 140px;
+  width: 340px;
+  word-wrap: normal;
+
+}
+
+.news-2-btn {
+  background-color: black;
+  color: white;
+  width: 130px;
+  height: 30px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-left: 190px;
+
+  border: none;
+
+  text-decoration: none;
+
+}
+
+
+
+.news-gap {
+  gap: 20px;
+}
+
+
+.faq-card {
+  width: 413.5px;
+  height: 200px;
+
+  background: #FFFFFF;
+  box-shadow: 0px 4px 4px 5px rgba(158, 158, 158, 0.25);
+  border-radius: 21px;
+
+  text-indent: 2em; 
+  margin: 0 0 1em; 
+  line-height: 1.6;
+
+
+}
+
+.faq-title {
+  font-size: 1.5rem;
+  font-family: InterRegular;
+  margin-bottom: 30px;
+
+  margin-top: 30px;
+
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(620px, 1fr)); 
+ 
+}

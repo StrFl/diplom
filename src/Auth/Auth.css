@@ -1,0 +1,92 @@
+.main-auth {
+    width: 400px;
+    background-color: rgb(255, 255, 255);
+
+    margin: auto;
+    margin-top: 100px;
+}
+
+.auth-img-container {
+    width: 297px;
+    margin-left: 35px;
+
+}
+
+.auth-container {
+    font-family: InterRegular;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+    margin-top: 80px;
+}
+
+.auth-con-title {
+    font-family: InterBold;
+    font-size: 1.5rem;
+}
+
+.auth-con-subtitle {
+    margin-top: 5px;
+}
+
+.auth-con-input {
+    margin-top: 20px;
+}
+.auth-con-btn {
+    margin-top: 10px;
+}
+
+.auth-input {
+    width: 400px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px rgb(200, 200, 200) solid;
+    text-align: center;
+}
+.auth-btn {
+    width: 400px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    color: white;
+
+}
+
+
+.auth-input::placeholder {
+    padding: 125px;
+}
+
+.auth-line {
+    width: 400px;
+}
+
+.auth-line-text {
+    margin-top: 20px;
+    width: 150px;
+    font-size: 0.8rem;
+    color: #828282;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.auth-line-1 {
+    width: 125px;
+    height: 1px;
+    border-top: 1px #E6E6E6 solid;
+    margin-top: 30px;
+}
+
+.reg-btn {
+    width: 400px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #EEEEEE;
+    color: black;
+    font-weight: 500;
+    margin-top: 24px;
+}

@@ -1,0 +1,142 @@
+.docs-title {
+    font-family: InterBold;
+    font-size: 2.3rem;
+    
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+    margin-top: 60px;
+}
+
+.docs-main {
+    width: 1280px;
+    margin-top: 80px;
+
+}
+
+.docs-filter {
+    border: 1px #E6E6E6 solid;
+    border-radius: 15px;
+
+    width: 296px;
+    height: 320px;
+
+    
+}
+
+.docs-filter-title {
+    font-family: Intermedium;
+    display: flex;
+    justify-content: center;
+
+    margin-top: 15px;
+}
+
+.docs-filter-input {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.filter-input {
+    border: 1px #E6E6E6 solid;
+    border-radius: 8px;
+    height: 35px;
+    width: 250px;
+    outline: none;
+    font-family: intermedium;
+
+    text-align: center;
+}
+
+.docs-filter-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.filter-btn {
+    border: none;
+    outline: none;
+    background-color: #0066B3;
+    color: white;
+    font-family: InterMedium;
+    border-radius: 8px;
+    height: 30px;
+    width: 150px;
+    margin-top: 10px;
+}
+
+.filter-res {
+    width: 950px;
+    height: 115px;
+    border: 1px #E6E6E6 solid;
+    border-radius: 15px;
+    margin-left: 20px;
+    padding: 10px;
+
+    margin-bottom: 10px;
+}
+
+
+.fil-res-title {
+    font-family: Intermedium;
+    width: 880px;
+    height: 30px;
+}
+
+.fil-res-type {
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 25px;
+
+    background-color: #0066B3;
+    color: white;
+
+    border-radius: 7px;
+
+    font-size: 0.8rem;
+    font-family: Intermedium;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 40px;
+}
+
+.res-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-left: 20px;
+    padding-right: 20px;
+    height: 25px;
+
+    background-color: #0066B3;
+    color: white;
+
+
+    font-size: 0.8rem;
+    font-family: Intermedium;
+
+    border-radius: 7px;
+
+    border: none;
+
+    margin-top: 40px;
+
+    text-decoration: none;
+}
+
+.fil-res-btn {
+    width: 880px;
+    display: flex;
+    justify-content: end;
+}
+
+.fil-res-margin-right {
+    margin-left: 10px;
+}

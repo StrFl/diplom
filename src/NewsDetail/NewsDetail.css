@@ -1,0 +1,50 @@
+.news-title-inside {
+    font-family: InterBold;
+    width: 750px;
+    min-width: 750px;
+    font-size: 32px;
+    margin-top: 80px;
+   margin-bottom: 50px;
+    text-align: left;
+
+
+}
+
+
+.news-text {
+    font-family: InterRegular;
+    width: 700px;
+    max-width: 724px;
+    font-size: 1.1rem;
+    margin-top: 40px;
+    text-wrap: 10px;
+
+    text-indent: 2em; 
+    margin: 0 0 1em; 
+    line-height: 1.6;
+}
+
+
+.news-img {
+    width: 100%;
+    min-width: 200px;
+    max-width: 795px;
+    height: auto;
+}
+
+.news-img-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.loading {
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 300px;
+}
